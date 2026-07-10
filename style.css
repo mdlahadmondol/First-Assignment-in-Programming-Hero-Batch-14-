@@ -190,3 +190,36 @@ hr {
   align-items: center;
   justify-content: center;
 }
+footer{
+  padding: 50px 0px 50px 0px;
+  background-color: #0D1B2A;
+  
+}
+.footer-icon{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.footer-icon h3{
+  color: white;
+}
+.social-icon{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.social-icon i{
+  color: white;
+  font-size: 20px;
+}
+.footer-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 50px 0px 50px;
+}
+.copyright-container p{
+  text-align: center;
+  font-size: 17px;
+  color: white;
+}
