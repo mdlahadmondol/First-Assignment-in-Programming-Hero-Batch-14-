@@ -41,7 +41,7 @@ header {
   text-align: center;
 }
 header button {
-  width: 11%;
+  width: 13%;
   margin-top: 300px;
   font-size: 17px;
   margin-bottom: 50px;
@@ -74,13 +74,99 @@ main {
   display: grid;
   gap: 5px;
 }
-.speaker-info h5{
+.speaker-info h5 {
   font-size: 17px;
-  color: #2563EB;
+  color: #2563eb;
 }
-.speaker-info strong{
+.speaker-info strong {
   font-size: 20px;
 }
-.speaker-info p{
+.speaker-info p {
   color: #575757;
+}
+.pricing-section {
+  margin: 100px 50px;
+}
+.pricing-section h2 {
+  font-size: 50px;
+  color: #0d1b2a;
+  text-align: center;
+}
+.pricing-section p {
+  color: #575757;
+  font-size: 17px;
+  text-align: center;
+}
+.pricing-info {
+  display: flex;
+  align-items: center;
+  margin-top: -20px;
+  margin-left: -20px;
+}
+.pricing-info i {
+  color: #1d4ed8;
+  font-size: 50px;
+}
+hr {
+  color: #E5E7EB;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+.pricing-container{
+  display: grid;
+  gap: 10px;
+  border: 2px solid whitesmoke;
+  border-radius: 17px;
+  padding: 20px;
+  margin-top: 20px;
+  width: 300px;
+
+}
+.pricing-container strong{
+  display: block;
+  font-size: 50px;
+}
+.pricing-container h5{
+  font-size: 17px;
+}
+.pricing-buton button{
+  background: white;
+  border: 2px solid whitesmoke;
+  color: black;
+  padding: 10px 35px 10px 35px;
+}
+.pricing-buton{
+  text-align: center;
+}
+.pricing-card{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.pro-pricing-container{
+  display: grid;
+  gap: 10px;
+  border: 2px solid whitesmoke;
+  border-radius: 17px;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: #0D1B2A;
+  color: white;
+  width: 300px;
+}
+.pro-pricing-container strong{
+  display: block;
+  font-size: 50px;
+}
+.pro-pricing-container h5{
+  font-size: 17px;
+}
+.pro-pricing-buton button{
+  background-color: #2563eb;
+}
+.pro-pricing-buton{
+  text-align: center;
+}
+.pro-pricing-container hr{
+  color: white;
 }
