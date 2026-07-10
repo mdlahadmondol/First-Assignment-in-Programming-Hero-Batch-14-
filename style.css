@@ -39,17 +39,48 @@ header {
   padding-top: 150px;
   color: white;
   text-align: center;
-  
- 
 }
 header button {
   width: 11%;
-  margin-top: 350px;
+  margin-top: 300px;
   font-size: 17px;
   margin-bottom: 50px;
 }
-header h2{
+header h2 {
   font-size: 50px;
   margin-bottom: 10px;
 }
-
+main {
+  margin: 50px 10px 50px 10px;
+}
+.main-container h2 {
+  font-size: 50px;
+  text-align: center;
+}
+.speaker-container {
+  margin: 50px 50px;
+  display: flex;
+  gap: 50px;
+}
+.card {
+  border: 2px solid whitesmoke;
+  border-radius: 17px;
+}
+.card img {
+  border-radius: 17px 17px 0px 0px;
+}
+.speaker-info {
+  margin: 15px;
+  display: grid;
+  gap: 5px;
+}
+.speaker-info h5{
+  font-size: 17px;
+  color: #2563EB;
+}
+.speaker-info strong{
+  font-size: 20px;
+}
+.speaker-info p{
+  color: #575757;
+}
